@@ -8,6 +8,13 @@ I work across product discovery, system design, evaluation, and launch judgment.
 
 [Portfolio](https://aboutrichie.vercel.app) · [LinkedIn](https://www.linkedin.com/in/richieriri/) · [Email](mailto:richardconstantine67@gmail.com)
 
+## Two decisions from my evaluation work
+
+- [Block a release](https://github.com/richardan01/evalxiety/blob/main/docs/case-studies/no-ship-human-data-decision.md) · A synthetic pricing workflow improved from 9/20 to 18/20, yet introduced a new approval failure.
+- [Withdraw a performance claim](https://github.com/richardan01/AI-Product-Lab/blob/main/evals/regeval/discovery-pass-2026-06-28.md) · Overlap with tuning data invalidated a held-out comparison.
+
+**Next research question** · When a required fact is missing, can an agent ask for it without unnecessarily blocking requests that have enough evidence?
+
 ## 🚀 Featured projects
 
 ### 🧪 [Evalxiety — evidence before release](https://github.com/richardan01/evalxiety)
